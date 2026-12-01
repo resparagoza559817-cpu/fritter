@@ -1,0 +1,12 @@
+FRITTER - full app (lib folder)
+
+1. In your project, delete everything inside lib/ and copy this lib/ folder in.
+   Also replace test/widget_test.dart with the one in this zip.
+2. In the terminal, inside the project folder, run:
+     flutter pub add provider sqflite path shared_preferences intl http
+3. Keep your pubspec.yaml assets and fonts as they are (assets/logos/ and Xolonium).
+4. Run on an Android emulator or a real Android phone (NOT Edge/Chrome):
+     flutter run
+5. For release builds only, add this line inside <manifest> in
+   android/app/src/main/AndroidManifest.xml so the exchange rate can load:
+     <uses-permission android:name="android.permission.INTERNET"/>
