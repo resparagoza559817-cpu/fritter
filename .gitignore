@@ -46,3 +46,6 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+lib_old/
+lib_lessold/
+lib_lesserold/
